@@ -1,3 +1,0 @@
-.. warning::
-
-  this is a test
