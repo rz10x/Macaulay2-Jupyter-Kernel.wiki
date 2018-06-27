@@ -10,8 +10,8 @@ see [Bash](https://github.com/takluyver/bash_kernel) and [Echo](https://github.c
 ```
 Skeleton/
 ├── demo/
-│   ├── normalize.min.css
-│   └── skeleton.css
+│   ├── ...
+│   └── ...
 ├── m2-mode-js/
 │   ├── main.js
 │   └── macaulay2.js
