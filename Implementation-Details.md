@@ -5,7 +5,7 @@ The first step is installing the python package itself, while the second is inst
 For examples referenced in the Jupyter documentation,
 see [Bash](https://github.com/takluyver/bash_kernel) and [Echo](https://github.com/jupyter/echo_kernel).
 
-### Source Code Directory Structure
+### Source Code Directory Structure  {#anchorName}
 
 ```shell
 Skeleton/
