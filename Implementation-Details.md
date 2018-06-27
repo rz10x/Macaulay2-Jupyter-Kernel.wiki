@@ -15,8 +15,7 @@ Skeleton/
 │   ├── main.js
 │   └── macaulay2.js
 ├── m2_kernel/       # kernel wrapper
-│   ├── main.js
-│   └── macaulay2.js
+│   └── ...          # which is an actual python package
 ├── setup.py
 ├── LICENSE
 ├── README.md
