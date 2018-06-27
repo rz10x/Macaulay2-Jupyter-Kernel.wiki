@@ -7,15 +7,14 @@ see [Bash](https://github.com/takluyver/bash_kernel) and [Echo](https://github.c
 
 ### Source Code Directory Structure
 
-```
+```shell
 Skeleton/
-├── demo/
-│   ├── ...
+├── demo/            # demo notebooks
 │   └── ...
-├── m2-mode-js/
+├── m2-mode-js/      # M2 mode for codemirror
 │   ├── main.js
 │   └── macaulay2.js
-├── m2_kernel/
+├── m2_kernel/       # kernel wrapper
 │   ├── main.js
 │   └── macaulay2.js
 ├── setup.py
