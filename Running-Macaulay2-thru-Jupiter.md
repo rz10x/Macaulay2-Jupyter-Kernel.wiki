@@ -1,4 +1,4 @@
 ## Shortcuts
 
-I personally find the key combination `90` a quick and convenient way to restart a kernel/session.
-To do that, ...
+I personally find the key combination `9,0` a quick and convenient way to restart a kernel/session.
+To do that, Help -> Edit Keyboard Shortcuts -> Add `9,0` shortcut to "restart kernel and clear output".
