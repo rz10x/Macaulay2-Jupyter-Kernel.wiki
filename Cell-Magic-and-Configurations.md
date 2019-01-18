@@ -4,8 +4,8 @@ It allows for changing configurable options on the fly.
 For example, you can change the way Macaulay2's output is presented by switching the [[output mode]],
 or set a timeout for a cell calculation.
 
-To set an configurable option `key` to `value`, add the line
+To set the configurable option `key` to `value`, add the line
 ```
 -- % key = some value 
 ```
-Whitespaces are mostly irrelevant.
+anywhere in a cell. Whitespaces are mostly irrelevant.
