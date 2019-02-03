@@ -1,3 +1,17 @@
+## Make a New Release
+
+```bash
+# (1) update CHANGELOG.md and __version__ in m2_kernel/__init__.py
+# (2) tag and push new version
+git tag $VERSION && git push origin $VERSION
+# (3) make source and built distributions
+python3 setup.py sdist bdist_wheel
+# export PATH=$PATH:~/Library/Python/3.7/bin/
+# (4) push them to PyPI
+python3 -m twine upload dist/*
+# (5) update Releases on Github
+```
+
 ## Run thru SSH
 
 ```bash
