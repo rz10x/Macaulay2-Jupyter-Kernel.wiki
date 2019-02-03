@@ -1,4 +1,4 @@
-## Make a New Release
+## New Release
 
 ```bash
 # (1) update CHANGELOG.md and __version__ in m2_kernel/__init__.py
