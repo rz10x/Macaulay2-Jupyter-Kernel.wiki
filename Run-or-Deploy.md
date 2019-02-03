@@ -1,4 +1,4 @@
-## Thru SSH
+## Through SSH
 
 ```bash
 # Server:
@@ -9,4 +9,8 @@ ssh -N -f -L localhost:8889:localhost:8889 username@your_remote_host_name
 open localhost:8889  # then enter token
 ```
 
-## Secure Public Connection
+## Deploy the Docker image
+```bash
+docker run -p 80:8890 rzlatev/m2jk
+# write down and share token, or use a config with a password
+```
