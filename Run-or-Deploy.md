@@ -2,7 +2,7 @@
 
 ```bash
 # Server:
-jupyter notebook --no-browser --port 8889
+jupyter notebook --no-browser --port 8890
 
 # Client:
 ssh -N -f -L localhost:8890:localhost:8890 username@your_remote_host_name
