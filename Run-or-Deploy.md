@@ -6,8 +6,8 @@
 git tag $VERSION && git push origin $VERSION
 # (3) make source and built distributions
 python3 setup.py sdist bdist_wheel
-# export PATH=$PATH:~/Library/Python/3.7/bin/
 # (4) push them to PyPI
+# export PATH=$PATH:~/Library/Python/3.7/bin/
 python3 -m twine upload dist/*
 # (5) update Releases on Github
 ```
