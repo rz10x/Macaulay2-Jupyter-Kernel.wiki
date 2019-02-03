@@ -1,4 +1,4 @@
-## Through SSH
+## Run thru SSH
 
 ```bash
 # Server:
