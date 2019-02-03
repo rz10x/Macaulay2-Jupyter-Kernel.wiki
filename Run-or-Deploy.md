@@ -11,7 +11,7 @@ open localhost:8889  # then enter token
 
 ## Deploy the Docker image
 ```bash
-# Host Server
+# Hosting Server:
 docker run -p 80:8890 rzlatev/m2jk &
 # write down and share token, or use a config with a password
 ```
